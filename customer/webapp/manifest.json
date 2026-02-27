@@ -1,0 +1,89 @@
+{
+  "_version": "1.81.0",
+
+  "sap.app": {
+    "id": "com.crm.customer",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}"
+  },
+
+  "sap.ui": {
+    "technology": "UI5",
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+
+  "sap.ui5": {
+
+    "rootView": {
+      "viewName": "com.crm.customer.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    },
+
+    "dependencies": {
+      "minUI5Version": "1.120.0",
+      "libs": {
+        "sap.ui.core": {},
+        "sap.m": {},
+        "sap.ui.layout": {}
+      }
+    },
+
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+
+    "models": {
+
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "com.crm.customer.i18n.i18n"
+        }
+      },
+
+      "": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/customerData.json"
+      }
+    },
+
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "viewPath": "com.crm.customer.view",
+        "controlId": "App",
+        "controlAggregation": "pages",
+        "async": true,
+        "transition": "slide"
+      },
+
+      "routes": [
+        {
+          "name": "RouteMain",
+          "pattern": "",
+          "target": "TargetMain"
+        }
+      ],
+
+      "targets": {
+        "TargetMain": {
+          "viewName": "Main",
+          "viewId": "Main"
+        }
+      }
+    }
+  }
+}

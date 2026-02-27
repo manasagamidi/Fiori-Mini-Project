@@ -1,0 +1,115 @@
+<mvc:View
+    controllerName="com.customeronboarding.projectcrm.projectcrm.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <App>
+        <pages>
+
+            <Page title="Customer Onboarding CRM">
+
+                <content>
+
+                    <VBox class="sapUiSmallMargin">
+
+                        <!-- Register Customer -->
+
+                        <Title text="Register Customer" titleStyle="H3"/>
+
+                        <Label text="Customer Name"/>
+                        <Input id="nameInput" placeholder="Enter Name"/>
+
+                        <Label text="Email"/>
+                        <Input id="emailInput" placeholder="Enter Email"/>
+
+                        <Label text="Phone"/>
+                        <Input id="phoneInput" placeholder="Enter Phone"/>
+
+                        <Label text="Address"/>
+                        <Input id="addressInput" placeholder="Enter Address"/>
+
+                        <Label text="City"/>
+                        <Input id="cityInput" placeholder="Enter City"/>
+
+                        <Label text="Country"/>
+                        <Input id="countryInput" placeholder="Enter Country"/>
+
+                        <Label text="Customer Type"/>
+                        <Select id="typeSelect">
+                            <items>
+                                <core:Item key="Individual" text="Individual"/>
+                                <core:Item key="Business" text="Business"/>
+                            </items>
+                        </Select>
+
+                        <Label text="Company Name"/>
+                        <Input id="companyInput" placeholder="If Business"/>
+
+                        <Button
+                            text="Add Customer"
+                            type="Emphasized"
+                            press="onAddCustomer"
+                            class="sapUiSmallMarginTop"/>
+
+                        <!-- Customer List -->
+
+                        <Title
+                            text="Customer List"
+                            titleStyle="H3"
+                            class="sapUiMediumMarginTop"/>
+
+                        <SearchField
+                            width="100%"
+                            liveChange="onSearchCustomer"
+                            placeholder="Search Customer"/>
+
+                        <Table
+                            id="customerTable"
+                            items="{/Customers}"
+                            growing="true"
+                            growingThreshold="10"
+                            class="sapUiSmallMarginTop">
+
+                            <columns>
+                                <Column><Text text="ID"/></Column>
+                                <Column><Text text="Name"/></Column>
+                                <Column><Text text="Email"/></Column>
+                                <Column><Text text="Phone"/></Column>
+                                <Column><Text text="City"/></Column>
+                                <Column><Text text="Country"/></Column>
+                                <Column><Text text="Type"/></Column>
+                                <Column><Text text="Action"/></Column>
+                            </columns>
+
+                            <items>
+                                <ColumnListItem>
+                                    <cells>
+                                        <Text text="{CustomerID}"/>
+                                        <Text text="{Name}"/>
+                                        <Text text="{Email}"/>
+                                        <Text text="{Phone}"/>
+                                        <Text text="{City}"/>
+                                        <Text text="{Country}"/>
+                                        <Text text="{CustomerType}"/>
+
+                                        <Button
+                                            text="Delete"
+                                            type="Reject"
+                                            press="onDeleteCustomer"/>
+                                    </cells>
+                                </ColumnListItem>
+                            </items>
+
+                        </Table>
+
+                    </VBox>
+
+                </content>
+
+            </Page>
+
+        </pages>
+    </App>
+
+</mvc:View>

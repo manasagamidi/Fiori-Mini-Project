@@ -1,0 +1,151 @@
+{
+  "_version": "1.81.0",
+
+  "sap.app": {
+    "id": "project1",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}"
+
+  },
+
+  "sap.ui": {
+    "technology": "UI5",
+
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+
+  "sap.ui5": {
+
+    "flexEnabled": true,
+
+    "rootView": {
+      "viewName": "project1.view.App",
+      "type": "XML",
+      "id": "app",
+      "async": true
+    },
+
+    "dependencies": {
+
+      "minUI5Version": "1.145.0",
+
+      "libs": {
+
+        "sap.m": {},
+        "sap.ui.core": {}
+
+      }
+
+    },
+
+    "contentDensities": {
+
+      "compact": true,
+      "cozy": true
+
+    },
+
+    "models": {
+
+      "i18n": {
+
+        "type": "sap.ui.model.resource.ResourceModel",
+
+        "settings": {
+
+          "bundleName": "project1.i18n.i18n"
+
+        }
+
+      }
+
+    },
+
+    "resources": {
+
+      "css": [
+
+        {
+          "uri": "css/style.css"
+        }
+
+      ]
+
+    },
+
+    "routing": {
+
+      "config": {
+
+        "routerClass": "sap.m.routing.Router",
+
+        "controlId": "app",
+
+        "controlAggregation": "pages",
+
+        "viewType": "XML",
+
+        "viewPath": "project1.view",
+
+        "async": true,
+
+        "transition": "slide"
+
+      },
+
+      "routes": [
+
+        {
+          "name": "main",
+          "pattern": "",
+          "target": "TargetMain"
+        },
+
+        {
+          "name": "status",
+          "pattern": "status",
+          "target": "TargetStatus"
+        }
+
+      ],
+
+      "targets": {
+
+        "TargetMain": {
+
+          "viewType": "XML",
+
+          "viewName": "Main",
+
+          "viewId": "Main"
+
+        },
+
+        "TargetStatus": {
+
+          "viewType": "XML",
+
+          "viewName": "Status",
+
+          "viewId": "Status"
+
+        }
+
+      }
+
+    }
+
+  }
+
+}

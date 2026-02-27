@@ -1,0 +1,64 @@
+{
+  "Customers": [
+    {
+      "CustomerID": "C1001",
+      "Name": "Ravi Kumar",
+      "Email": "ravi.kumar@gmail.com",
+      "Phone": "9876543210",
+      "Address": "Benz Circle",
+      "City": "Vijayawada",
+      "Country": "India",
+      "CustomerType": "Individual",
+      "CompanyName": "",
+      "CreatedOn": "2026-01-10"
+    },
+    {
+      "CustomerID": "C1002",
+      "Name": "Suresh Reddy",
+      "Email": "suresh.reddy@gmail.com",
+      "Phone": "9123456780",
+      "Address": "Madhapur",
+      "City": "Hyderabad",
+      "Country": "India",
+      "CustomerType": "Business",
+      "CompanyName": "SR Tech Solutions",
+      "CreatedOn": "2026-01-15"
+    },
+    {
+      "CustomerID": "C1003",
+      "Name": "Anjali Sharma",
+      "Email": "anjali.sharma@gmail.com",
+      "Phone": "9988776655",
+      "Address": "Whitefield",
+      "City": "Bangalore",
+      "Country": "India",
+      "CustomerType": "Individual",
+      "CompanyName": "",
+      "CreatedOn": "2026-01-20"
+    },
+    {
+      "CustomerID": "C1004",
+      "Name": "Rahul Verma",
+      "Email": "rahul.verma@gmail.com",
+      "Phone": "9012345678",
+      "Address": "Connaught Place",
+      "City": "Delhi",
+      "Country": "India",
+      "CustomerType": "Business",
+      "CompanyName": "Verma Enterprises",
+      "CreatedOn": "2026-01-25"
+    },
+    {
+      "CustomerID": "C1005",
+      "Name": "Priya Nair",
+      "Email": "priya.nair@gmail.com",
+      "Phone": "9090909090",
+      "Address": "Marine Drive",
+      "City": "Mumbai",
+      "Country": "India",
+      "CustomerType": "Individual",
+      "CompanyName": "",
+      "CreatedOn": "2026-02-01"
+    }
+  ]
+}

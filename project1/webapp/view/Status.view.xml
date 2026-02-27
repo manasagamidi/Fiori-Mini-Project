@@ -1,0 +1,35 @@
+<mvc:View
+ xmlns="sap.m"
+ xmlns:mvc="sap.ui.core.mvc"
+ controllerName="project1.controller.Status">
+
+<Page title="Customer Status">
+
+<List items="{/customers}">
+
+<ObjectListItem
+ title="{name}"
+ number="{phone}">
+
+<firstStatus>
+
+<ObjectStatus
+ text="{status}"
+ state="{
+ path: 'status',
+ formatter: '.statusColor'
+ }"/>
+
+</firstStatus>
+
+</ObjectListItem>
+
+</List>
+
+<Button
+ text="Back"
+ press="onBack"/>
+
+</Page>
+
+</mvc:View>

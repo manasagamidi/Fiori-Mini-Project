@@ -1,0 +1,91 @@
+<mvc:View
+    controllerName="project1.controller.Main"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui bvb.core">
+
+<Page id="_IDGenPage" title="Customer Onboarding">
+
+<VBox id="_IDGenVBox1" class="sapUiMediumMargin" width="400px">
+
+
+
+<!-- Name -->
+<Label id="_IDGenLabel" text="Customer Name" required="true"/>
+<Input
+    id="nameInput"
+    placeholder="Enter full name"
+    value="{/newCustomer/name}"/>
+
+
+<!-- Email -->
+<Label id="_IDGenLabel1" text="Email" required="true"/>
+<Input
+    id="emailInput"
+    placeholder="example@gmail.com"
+    liveChange="onEmailChange"
+    value="{/newCustomer/email}"/>
+
+
+<!-- Mobile -->
+<Label id="_IDGenLabel2" text="Mobile Number" required="true"/>
+<Input
+    id="phoneInput"
+    placeholder="10-digit mobile number"
+    liveChange="onPhoneChange"
+    value="{/newCustomer/phone}"
+    type="Tel"/>
+
+
+<!-- Company -->
+<Label id="_IDGenLabel3" text="Company"/>
+<Input
+    id="companyInput"
+    placeholder="Company name"
+    value="{/newCustomer/company}"/>
+
+
+<!-- OTP Section -->
+<Label id="_IDGenLabel4" text="Email OTP Verification"/>
+
+<HBox id="_IDGenHBox" renderType="Bare" alignItems="Center" class="sapUiSmallMarginBottom">
+
+<Button id="_IDGenButton"
+    text="Send OTP"
+    type="Emphasized"
+    press="onSendOTP"/>
+
+<Input
+    id="otpInput"
+    placeholder="Enter OTP"
+    width="120px"
+    class="sapUiSmallMarginBegin"/>
+
+<Button id="_IDGenButton1"
+    text="Verify OTP"
+    press="onVerifyOTP"
+    class="sapUiSmallMarginBegin"/>
+
+</HBox>
+
+
+<!-- Submit -->
+<Button id="_IDGenButton2"
+    text="Submit"
+    type="Accept"
+    press="onSubmit"
+    class="sapUiSmallMarginTop"/>
+
+
+<!-- View Status -->
+<Button id="_IDGenButton3"
+    text="View Status"
+    type="Default"
+    press="onViewStatus"
+    class="sapUiSmallMarginTop"/>
+
+</VBox>
+
+</Page>
+
+</mvc:View>
